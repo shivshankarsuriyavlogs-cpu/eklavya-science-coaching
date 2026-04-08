@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="hi, en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <!-- SEO Meta -->
+    <title>Eklavya Science Coaching Centre | Best Science Coaching in Mithapur, Bihar</title>
+    <meta name="description" content="Eklavya Science Coaching Centre, Mithapur - Shiksha hi safalta ki kunji hai. Best coaching for Science & Math (Class 8-12). Principal Santosh Sir.">
+    <meta name="keywords" content="Best coaching in Mithapur, Science coaching Bihar, Class 10 coaching Mithapur, Eklavya Science, Santosh Sir, Rampur Lahi, Madhepura">
+    <!-- Favicon & Logo (using provided FB link as reference) -->
+    <link rel="icon" href="https://scontent-ccu2-2.xx.fbcdn.net/v/t39.30808-6/625184536_916411320955253_7406713666963388849_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=Fg3YU5YFnOUQ7kNvwELCXDS&_nc_oc=AdoV3eSDTvbW4iiSGA8usDI3qhhYP8e9iCgMC6yJ8d0zaeFqO8fh8SLpEoH1OWWC3X-nTr5iSfXqq8WNo6X_E8Mk&_nc_zt=23&_nc_ht=scontent-ccu2-2.xx&_nc_gid=Pj5OK_M8k3TkrnIaYif23g&_nc_ss=7a3a8&oh=00_Af2aoxaqis8NZz57E-XG1WXqtStk81SA0gJO_1RJ8HqRQw&oe=69DBC922" type="image/jpeg">
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts: Poppins & Hind (Attractive, clean) -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Hind', sans-serif;
+            background: #f9fbfd;
+            color: #1e2a41;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: #0b3b5c;
+        }
+        /* Theme: Blue + White + Light Green */
+        :root {
+            --primary-blue: #0a66b9;
+            --deep-blue: #0b3b5c;
+            --light-green: #e2f0e6;
+            --accent-green: #2e7d5e;
+            --white: #ffffff;
+            --gray-light: #f4f7fc;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Header / Navigation */
+        .navbar {
+            background: var(--white);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .logo-img {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--primary-blue);
+        }
+        .logo-text h2 {
+            color: var(--deep-blue);
+            font-size: 1.5rem;
+            letter-spacing: -0.5px;
+        }
+        .logo-text p {
+            font-size: 0.9rem;
+            color: #2e7d5e;
+            font-weight: 500;
+        }
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            font-weight: 600;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #1e2a41;
+            transition: color 0.2s;
+            font-size: 1rem;
+        }
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+        .menu-toggle {
+            display: none;
+            font-size: 1.8rem;
+            color: var(--deep-blue);
+            cursor: pointer;
+        }
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background: var(--primary-blue);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: all 0.25s;
+            box-shadow: 0 4px 10px rgba(10,102,185,0.2);
+            font-family: 'Poppins', sans-serif;
+        }
+        .btn-outline {
+            background: transparent;
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+            box-shadow: none;
+        }
+        .btn-outline:hover {
+            background: var(--primary-blue);
+            color: white;
+        }
+        .btn-green {
+            background: var(--accent-green);
+            box-shadow: 0 4px 10px rgba(46,125,94,0.2);
+        }
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 6px 16px rgba(37,211,102,0.3);
+            z-index: 1000;
+            text-decoration: none;
+        }
+        /* Sections */
+        section {
+            padding: 60px 0;
+        }
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title:after {
+            content: '';
+            width: 70px;
+            height: 4px;
+            background: var(--accent-green);
+            display: block;
+            margin-top: 8px;
+            border-radius: 4px;
+        }
+        .bg-light {
+            background: var(--light-green);
+        }
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 24px;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.04);
+            transition: transform 0.2s;
+            height: 100%;
+        }
+        /* Home hero */
+        .hero {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .hero-content {
+            flex: 1.2;
+        }
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        .principal-photo {
+            max-width: 280px;
+            border-radius: 30px;
+            box-shadow: 20px 20px 0 var(--light-green);
+            border: 4px solid white;
+        }
+        .highlight-badge {
+            background: var(--accent-green);
+            color: white;
+            padding: 6px 16px;
+            border-radius: 30px;
+            display: inline-block;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        /* Grids */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+        .notice-board {
+            background: #fff9e0;
+            border-left: 6px solid #f4b836;
+            padding: 20px;
+            border-radius: 16px;
+        }
+        .testimonial-card {
+            background: white;
+            border-radius: 24px;
+            padding: 24px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.02);
+            border: 1px solid #e2f0e6;
+        }
+        /* Contact form */
+        .form-group {
+            margin-bottom: 18px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1.5px solid #dde7f0;
+            border-radius: 20px;
+            font-family: 'Hind', sans-serif;
+            font-size: 1rem;
+        }
+        .map-container {
+            border-radius: 24px;
+            overflow: hidden;
+            height: 250px;
+        }
+        footer {
+            background: var(--deep-blue);
+            color: #ddd;
+            padding: 30px 0;
+            text-align: center;
+        }
+        /* Mobile responsiveness */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background: white;
+                padding: 20px 0;
+                gap: 16px;
+                text-align: center;
+                margin-top: 15px;
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .menu-toggle {
+                display: block;
+            }
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .section-title {
+                font-size: 1.9rem;
+            }
+        }
+        /* Principal message styling */
+        .principal-msg {
+            background: linear-gradient(145deg, #ffffff 0%, #f0f9ff 100%);
+            border-radius: 32px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+        /* WhatsApp icon */
+        .fa-whatsapp {
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+        /* Gallery images placeholder */
+        .gallery-img {
+            background: #cbdbe9;
+            height: 200px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0b3b5c;
+            font-weight: 600;
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Fixed WhatsApp Button -->
+<a href="https://wa.me/919XXXXXXXXX" class="whatsapp-btn" target="_blank" aria-label="WhatsApp" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Navigation -->
+<header class="navbar">
+    <div class="container nav-container">
+        <div class="logo-area">
+            <img src="https://scontent-ccu2-2.xx.fbcdn.net/v/t39.30808-6/625184536_916411320955253_7406713666963388849_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=Fg3YU5YFnOUQ7kNvwELCXDS&_nc_oc=AdoV3eSDTvbW4iiSGA8usDI3qhhYP8e9iCgMC6yJ8d0zaeFqO8fh8SLpEoH1OWWC3X-nTr5iSfXqq8WNo6X_E8Mk&_nc_zt=23&_nc_ht=scontent-ccu2-2.xx&_nc_gid=Pj5OK_M8k3TkrnIaYif23g&_nc_ss=7a3a8&oh=00_Af2aoxaqis8NZz57E-XG1WXqtStk81SA0gJO_1RJ8HqRQw&oe=69DBC922" alt="Eklavya Logo" class="logo-img">
+            <div class="logo-text">
+                <h2>Eklavya Science</h2>
+                <p>Shiksha hi safalta ki kunji hai</p>
+            </div>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#faculty">Faculty</a>
+            <a href="#results">Results</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- HOME Section -->
+    <section id="home">
+        <div class="container hero">
+            <div class="hero-content">
+                <span class="highlight-badge"><i class="fas fa-star"></i> Best science coaching in madhepura</span>
+                <h1 style="font-size: 2.8rem; line-height: 1.2;">Eklavya Science Coaching Centre</h1>
+                <p style="font-size: 1.4rem; color: #2e7d5e; margin: 15px 0 20px;">"Shiksha hi safalta ki kunji hai"</p>
+                <p style="font-size: 1.2rem; margin-bottom: 25px;">Building strong foundations for classes 8 to 12 in Science & Math. Led by Santosh Sir.</p>
+                <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                    <a href="#admission" class="btn">📝 Join Now</a>
+                    <a href="#contact" class="btn btn-outline">📞 Contact Us</a>
+                </div>
+                <!-- Principal message inline -->
+                <div class="principal-msg" style="margin-top: 30px;">
+                    <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+                        <img src="https://scontent-ccu2-1.xx.fbcdn.net/v/t39.30808-6/629140161_926498236613228_5641394781667289245_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_ohc=c6Wg0o0FBlIQ7kNvwFbRw7v&_nc_oc=AdoObKQ6uIvvR_1-omgh9enVVwQW-UtKjnHbEzLwUjDXZAZ1ifGg-eYsQUXVojaK1ipsxyQYQFcb75AZJz94WEEu&_nc_zt=23&_nc_ht=scontent-ccu2-1.xx&_nc_gid=W6mDY79kDJoTJFdYOmArVw&_nc_ss=7a3a8&oh=00_Af01G1h1tHTD5169-34tm1YSHsd-YvqNFEJWhp8AdAeH7w&oe=69DBAAFD" alt="Santosh Sir" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid var(--primary-blue);">
+                        <div>
+                            <h3 style="color: #0b3b5c;">👨‍🏫 Santosh Sir (Principal)</h3>
+                            <p style="font-style: italic; font-size: 1.15rem;">"Hamari coaching ka lakshya har student ko strong foundation dena hai, taaki wo apne sapne pura kar sake."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://scontent-ccu2-1.xx.fbcdn.net/v/t39.30808-6/629140161_926498236613228_5641394781667289245_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_ohc=c6Wg0o0FBlIQ7kNvwFbRw7v&_nc_oc=AdoObKQ6uIvvR_1-omgh9enVVwQW-UtKjnHbEzLwUjDXZAZ1ifGg-eYsQUXVojaK1ipsxyQYQFcb75AZJz94WEEu&_nc_zt=23&_nc_ht=scontent-ccu2-1.xx&_nc_gid=W6mDY79kDJoTJFdYOmArVw&_nc_ss=7a3a8&oh=00_Af01G1h1tHTD5169-34tm1YSHsd-YvqNFEJWhp8AdAeH7w&oe=69DBAAFD" alt="Santosh Sir" class="principal-photo">
+            </div>
+        </div>
+    </section>
+
+    <!-- NOTICE SECTION -->
+    <section style="padding: 20px 0;">
+        <div class="container">
+            <div class="notice-board">
+                <h3><i class="fas fa-bullhorn" style="margin-right: 10px;"></i> Notice Board</h3>
+                <marquee behavior="scroll" direction="left" style="font-weight: 500;">📢 New batch for Class 10 starts from 15th June. Register now!  |  🏆 Free demo classes for 8th & 9th |  📞 Admission open for 2025-26 session.</marquee>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US Section -->
+    <section id="about" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="grid-3" style="margin-top: 30px;">
+                <div class="card">
+                    <i class="fas fa-graduation-cap" style="font-size: 2.5rem; color: var(--primary-blue);"></i>
+                    <h3>Our Institute</h3>
+                    <p>Eklavya Science Coaching Centre, located at Rampur Lahi, Shankarpur, Madhepura (madhepura, Bihar), is a premier institute for science and mathematics. We nurture students from class 8 to 12 with a focus on conceptual clarity and academic excellence.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-bullseye" style="font-size: 2.5rem; color: var(--accent-green);"></i>
+                    <h3>Mission & Vision</h3>
+                    <p><strong>Mission:</strong> To provide affordable, high-quality science education to every student.<br>
+                    <strong>Vision:</strong> To be the most trusted coaching in Mithapur, empowering students for competitive exams and board success.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-user-tie" style="font-size: 2.5rem; color: #0b3b5c;"></i>
+                    <h3>Santosh Sir's Experience</h3>
+                    <p>With over 12+ years of teaching experience, Santosh Sir has guided thousands of students. His unique methodology and dedication make complex topics simple. Under his leadership, Eklavya has become synonymous with 'Best Science Coaching in Mithapur'.</p>
+                </div>
+            </div>
+            <div style="margin-top: 40px;">
+                <h3>⭐ Why Choose Us?</h3>
+                <div class="grid-4">
+                    <div class="card">✅ Experienced faculty</div>
+                    <div class="card">✅ Regular tests & feedback</div>
+                    <div class="card">✅ Small batch size</div>
+                    <div class="card">✅ Affordable fees</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES Section -->
+    <section id="courses">
+        <div class="container">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="grid-3">
+                <div class="card" style="border-top: 6px solid var(--primary-blue);">
+                    <h3>📘 Class 8, 9, 10</h3>
+                    <p><strong>Science & Mathematics</strong></p>
+                    <p>Foundation building, NCERT focus, practical approach. Special batches for board preparation.</p>
+                </div>
+                <div class="card" style="border-top: 6px solid var(--accent-green);">
+                    <h3>🔬 Class 11 & 12 (Science)</h3>
+                    <p><strong>Physics, Chemistry, Biology</strong></p>
+                    <p>Comprehensive coaching for CBSE/BSEB. Regular tests, doubt sessions, and competitive edge.</p>
+                </div>
+                <div class="card" style="border-top: 6px solid #f4b836;">
+                    <h3>📝 Special Batches</h3>
+                    <p><strong>Crash Course & Test Series</strong></p>
+                    <p>For Class 10 & 12 board exams. Includes previous year papers and weekly assessments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FACULTY Section -->
+    <section id="faculty" class="bg-light">
+        <div class="container">
+            <h2 class="section-title">Our Respected Faculty</h2>
+            <div class="grid-3">
+                <div class="card" style="text-align: center;">
+                    <img src="https://scontent-ccu2-1.xx.fbcdn.net/v/t39.30808-6/629140161_926498236613228_5641394781667289245_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=7b2446&_nc_ohc=c6Wg0o0FBlIQ7kNvwFbRw7v&_nc_oc=AdoObKQ6uIvvR_1-omgh9enVVwQW-UtKjnHbEzLwUjDXZAZ1ifGg-eYsQUXVojaK1ipsxyQYQFcb75AZJz94WEEu&_nc_zt=23&_nc_ht=scontent-ccu2-1.xx&_nc_gid=W6mDY79kDJoTJFdYOmArVw&_nc_ss=7a3a8&oh=00_Af01G1h1tHTD5169-34tm1YSHsd-YvqNFEJWhp8AdAeH7w&oe=69DBAAFD" alt="Santosh Sir" style="width:130px; height:130px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 3px solid #0a66b9;">
+                    <h3>Santosh Sir</h3>
+                    <p>Principal & Senior Science Educator (Physics, Chemistry)</p>
+                    <p>12+ Years Experience</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div style="background: #bdd3e8; width:130px; height:130px; border-radius: 50%; margin:0 auto 15px; display: flex; align-items: center; justify-content: center; font-size: 3rem; color:#0b3b5c;"><i class="fas fa-user-graduate"></i></div>
+                    <h3>Anjali Sharma</h3>
+                    <p>Mathematics & Biology Faculty</p>
+                    <p>M.Sc., B.Ed. | 7+ years</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <div style="background: #bdd3e8; width:130px; height:130px; border-radius: 50%; margin:0 auto 15px; display: flex; align-items: center; justify-content: center; font-size: 3rem; color:#0b3b5c;"><i class="fas fa-flask"></i></div>
+                    <h3>Vikash Kumar</h3>
+                    <p>Chemistry & Competitive coach</p>
+                    <p>M.Sc. Chemistry</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTS / Achievements + Testimonials -->
+    <section id="results">
+        <div class="container">
+            <h2 class="section-title">Results & Achievements</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>🏆 Toppers 2024</h3>
+                    <ul style="list-style: none;">
+                        <li>🌟 Riya Kumari - 97.2% (Class 10)</li>
+                        <li>🌟 Aditya Raj - 95.6% (Class 12 Science)</li>
+                        <li>🌟 Sneha Bharti - 94.8% (Class 10)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>📈 Success Stories</h3>
+                    <p>"Eklavya coaching ne mera base strong kiya. Santosh Sir ka padhaya hua har concept clear tha." – <strong>Rahul, now at IIT Patna</strong></p>
+                    <p>"Best decision to join Eklavya. Faculty is very supportive." – <strong>Neha (MBBS aspirant)</strong></p>
+                </div>
+                <div class="card">
+                    <h3>📊 Yearly Performance</h3>
+                    <p>100+ students scored above 90% in boards 2024. 85% selection in competitive exams.</p>
+                </div>
+            </div>
+            <!-- Testimonials dedicated -->
+            <h3 style="margin: 40px 0 20px;">❤️ What Students Say</h3>
+            <div class="grid-3">
+                <div class="testimonial-card">“Santosh Sir explains topics in very easy way. My physics improved drastically.” – <strong>Ankit, Class 12</strong></div>
+                <div class="testimonial-card">“The environment is friendly and focus on basics. Highly recommend!” – <strong>Pooja, Class 10</strong></div>
+                <div class="testimonial-card">“Best science coaching in Mithapur, no doubt. Thank you Eklavya team.” – <strong>Ravi Shankar</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <!-- GALLERY Section -->
+<section id="gallery" class="bg-light">
+    <div class="container">
+        <h2 class="section-title">Gallery</h2>
+        <div class="grid-4">
+            <!-- Classroom Photo -->
+            <div class="gallery-img" style="background-image: url('https://scontent-ccu2-1.xx.fbcdn.net/v/t39.30808-6/481089787_656927083570346_5126940622191139987_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=7b2446&_nc_ohc=2UdtJVjnZtEQ7kNvwGIL9hd&_nc_oc=AdpYQoSmmInL8o4ZeM7ZsFSHQg0XTWN1BZ5BfCrI_GgJq56Re0KnbDuyeDfIumRB0JhXUgLmE6f3GCw5jqFDoguR&_nc_zt=23&_nc_ht=scontent-ccu2-1.xx&_nc_gid=nhCPb9Pts51CPdyOqGHb2g&_nc_ss=7a3a8&oh=00_Af2_hZ85ygK2mKacqzzd_snVYuMIJ0aUp5zMeMCPW9fi5g&oe=69DBC82A'); background-size: cover; background-position: center; min-height: 220px; border-radius: 20px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 15px;">
+                <span style="background: rgba(10,102,185,0.85); color: white; padding: 8px 20px; border-radius: 40px; font-weight: 600; backdrop-filter: blur(4px);">📸 Classroom</span>
+            </div>
+            
+            <!-- Practical Lab Photo -->
+            <div class="gallery-img" style="background-image: url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&auto=format&fit=crop'); background-size: cover; background-position: center; min-height: 220px; border-radius: 20px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 15px;">
+                <span style="background: rgba(46,125,94,0.85); color: white; padding: 8px 20px; border-radius: 40px; font-weight: 600; backdrop-filter: blur(4px);">🧪 Practical Lab</span>
+            </div>
+            
+            <!-- Annual Function Photo -->
+            <div class="gallery-img" style="background-image: url('https://scontent-ccu1-1.xx.fbcdn.net/v/t39.30808-6/483520940_666918165904571_9003213134051809328_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=2a1932&_nc_ohc=KEahad5paokQ7kNvwGgzx5w&_nc_oc=AdqsWP8Po_gQcPXh67xHYOWx9_-c-ib8JtAgmuc4XDcs8CPMbroXssGQAEswtOzJz4K1tpgULs7zzlTyh9BgNeem&_nc_zt=23&_nc_ht=scontent-ccu1-1.xx&_nc_gid=X5NYm4l6kxR2BkcJezvhrA&_nc_ss=7a3a8&oh=00_Af1042u2qNzZHy06RmeSX413BVipsjZfd83MbcBRpMCpEA&oe=69DBB3EF'); background-size: cover; background-position: center; min-height: 220px; border-radius: 20px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 15px;">
+                <span style="background: rgba(244,184,54,0.85); color: white; padding: 8px 20px; border-radius: 40px; font-weight: 600; backdrop-filter: blur(4px);">🎉 Annual Function</span>
+            </div>
+            
+            <!-- Prize Distribution Photo -->
+            <div class="gallery-img" style="background-image: url('https://scontent-ccu1-1.xx.fbcdn.net/v/t39.30808-6/480969957_655381000391621_5858426551598629929_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=7b2446&_nc_ohc=Fp6lmsSnV_QQ7kNvwEMLX4b&_nc_oc=Adq0tNCBTO-vRP1PeiwFedh108DiqqPKKYcc4CJz3IguqNf4BuS97V1myBJv7Auisv0YEPAtnv9fwZz_PA6aif76&_nc_zt=23&_nc_ht=scontent-ccu1-1.xx&_nc_gid=iB0XAx7NDFApulECLe_6gA&_nc_ss=7a3a8&oh=00_Af0W097IRSLXSKfM31FAvYIxVjREaWscPEf5v3rKYK56OQ&oe=69DBD5FA'}
+                <span style="background: rgba(11,59,92,0.85); color: white; padding: 8px 20px; border-radius: 40px; font-weight: 600; backdrop-filter: blur(4px);">🏅 Prize Distribution</span>
+            </div>
+        </div>
+        <p style="margin-top: 20px; text-align: center; color: #0b3b5c; font-weight: 500;">✨ Glimpses of our coaching centre activities</p>
+    </div>
+</section>
+    </section>
+
+    <!-- ADMISSION FORM + CONTACT combined -->
+    <section id="admission">
+        <div class="container">
+            <div class="grid-3" style="align-items: start;">
+                <div class="card" style="grid-column: span 2;">
+                    <h2><i class="fas fa-pencil-alt"></i> Admission / Enquiry Form</h2>
+                    <form>
+                        <div class="form-group"><input type="text" placeholder="Student Name" required></div>
+                        <div class="form-group"><input type="text" placeholder="Parent/Guardian"></div>
+                        <div class="form-group"><select><option>Select Class</option><option>Class 8</option><option>Class 9</option><option>Class 10</option><option>Class 11</option><option>Class 12</option></select></div>
+                        <div class="form-group"><input type="tel" placeholder="Phone Number"></div>
+                        <button class="btn btn-green" style="width:100%;">Submit & Apply</button>
+                    </form>
+                </div>
+                <div class="card">
+                    <h3>📞 Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rampur Lahi, Shankarpur, Madhepura, Mithapur, Bihar</p>
+                    <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> eklavyascience@gmail.com</p>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28677.51886487976!2d86.66291595!3d25.921457!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ef8e5f5a5b5e5d%3A0x9c5b5b5b5b5b5b5b!2sMadhepura%2C%20Bihar!5e0!3m2!1sen!2sin!4v1715000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT US with full details -->
+    <section id="contact" style="padding-top: 20px;">
+        <div class="container" style="text-align: center;">
+            <p style="font-size: 1.2rem;">📍 Address: madhepura, Bihar (Rampur Lahi, Shankarpur, Madhepura) <br> 📧 esccentreoffical@gmail.com  |  ☎️ +91-9798796315</p>
+             <a href="https://youtube.com/@ekalavyaonlineclas?si=nbhn5t5PTsdnHP9N" class="btn" style="margin-top: 10px;" target="_blank"><i class="fab fa-youtube"></i> YouTube Channel</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <img src="https://scontent-ccu2-2.xx.fbcdn.net/v/t39.30808-6/625184536_916411320955253_7406713666963388849_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=1d70fc&_nc_ohc=Fg3YU5YFnOUQ7kNvwELCXDS&_nc_oc=AdoV3eSDTvbW4iiSGA8usDI3qhhYP8e9iCgMC6yJ8d0zaeFqO8fh8SLpEoH1OWWC3X-nTr5iSfXqq8WNo6X_E8Mk&_nc_zt=23&_nc_ht=scontent-ccu2-2.xx&_nc_gid=Pj5OK_M8k3TkrnIaYif23g&_nc_ss=7a3a8&oh=00_Af2aoxaqis8NZz57E-XG1WXqtStk81SA0gJO_1RJ8HqRQw&oe=69DBC922" alt="Logo" style="width:50px; border-radius: 50%;">
+        <p style="margin-top: 16px;">© 2026 Eklavya Science Coaching Centre. Shiksha hi safalta ki kunji hai.</p>
+        <p>Best coaching in madhepura | Science coaching Bihar | Class 10 coaching madhepura</p>
+    </div>
+</footer>
+
+<script>
+    // Mobile menu toggle
+    const toggleBtn = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+    toggleBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+    // Smooth scroll
+    document.querySelectorAll('.nav-links a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if(targetId.startsWith('#')) {
+                const target = document.querySelector(targetId);
+                if(target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                    navLinks.classList.remove('active');
+                }
+            }
+        });
+    });
+</script>
+<!-- Additional SEO friendly fast loading (inline styles, minimal js) -->
+</body>
+</html>
